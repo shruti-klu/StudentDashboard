@@ -652,7 +652,7 @@ def student_study_hours_seaborn(students):
 def data_visualization_menu(students):
     while True:
         print("\n--- DATA VISUALIZATION ---")
-        print("1. Student Study Hours - Line Chart")
+        print("1. Student Study Hours - Line Chart" )
         print("2. Student Study Hours - Bar Chart")
         print("3. Student Study Hours - Pie Chart")
         print("4. Student Study Hours - Histogram Chart")
