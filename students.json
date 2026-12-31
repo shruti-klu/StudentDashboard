@@ -1,0 +1,81 @@
+[
+    {
+        "student_id": "101",
+        "name": "shruti",
+        "subjects": {
+            "python": 2.0,
+            "english": 3.0,
+            "hindi": 3.0
+        },
+        "study_date": "27-12-2026",
+        "total_hours": 8.0,
+        "average_hours": 2.6666666666666665,
+        "status": "Moderate Study Schedule"
+    },
+    {
+        "student_id": "102",
+        "name": "pooja",
+        "subjects": {
+            "python": 3.0,
+            "hindi": 2.0,
+            "english": 4.0
+        },
+        "study_date": "27-12-2026",
+        "total_hours": 9.0,
+        "average_hours": 3.0,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "103",
+        "name": "tasleem",
+        "subjects": {
+            "python": 3.0,
+            "english": 4.0,
+            "hindi": 5.0
+        },
+        "study_date": "27-12-2026",
+        "total_hours": 12.0,
+        "average_hours": 4.0,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "104",
+        "name": "mahira",
+        "subjects": {
+            "python": 4.0,
+            "english": 4.0,
+            "hindi": 4.0,
+            "data structure": 2.0
+        },
+        "study_date": "27-12-2026",
+        "total_hours": 14.0,
+        "average_hours": 3.5,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "105",
+        "name": "aman",
+        "subjects": {
+            "hindi": 4.0,
+            "english": 5.0,
+            "python": 3.0
+        },
+        "study_date": "27-12-2026",
+        "total_hours": 12.0,
+        "average_hours": 4.0,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "106",
+        "name": "sai",
+        "subjects": {
+            "data structure": 4.0,
+            "python": 3.0,
+            "english": 5.0
+        },
+        "study_date": "26-12-2026",
+        "total_hours": 12.0,
+        "average_hours": 4.0,
+        "status": "Good Study Schedule"
+    }
+]

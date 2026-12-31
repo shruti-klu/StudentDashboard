@@ -1,0 +1,7 @@
+Student_ID,Name,Subjects,Study_Date,Total_Hours,Average_Hours,Status
+101,shruti,"{""python"": 2.0, ""english"": 3.0, ""hindi"": 3.0}",27-12-2026,8.0,2.6666666666666665,Moderate Study Schedule
+102,pooja,"{""python"": 3.0, ""hindi"": 2.0, ""english"": 4.0}",27-12-2026,9.0,3.0,Good Study Schedule
+103,tasleem,"{""python"": 3.0, ""english"": 4.0, ""hindi"": 5.0}",27-12-2026,12.0,4.0,Good Study Schedule
+104,mahira,"{""python"": 4.0, ""english"": 4.0, ""hindi"": 4.0, ""data structure"": 2.0}",27-12-2026,14.0,3.5,Good Study Schedule
+105,aman,"{""hindi"": 4.0, ""english"": 5.0, ""python"": 3.0}",27-12-2026,12.0,4.0,Good Study Schedule
+106,sai,"{""data structure"": 4.0, ""python"": 3.0, ""english"": 5.0}",26-12-2026,12.0,4.0,Good Study Schedule
