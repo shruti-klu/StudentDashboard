@@ -611,6 +611,24 @@ def pie_chart(students):
     plt.title("Student-wise Study Hours Distribution")
     plt.show()
 
+    def student_study_hours_histogram(students):
+        study_hours = []
+        for student in students:
+            if student.total_hours is not None:
+                study_hours.append(student.total_hours)
+        if len(study_hours) == 0:
+            print("No study hour data available!")
+            return
+        plt.figure(figsize=(8, 5))
+        plt.hist(study_hours, bins=5, edgecolor='black')
+        plt.title("Student Study Hours Distribution")
+        plt.xlabel("Study Hours")
+        plt.ylabel("Number of Students")
+
+        plt.grid(axis='y')
+
+        plt.show()
+
 # Data Visualization submenu
 def data_visualization_menu(students):
     while True:
