@@ -558,7 +558,7 @@ def student_study_hours_line_chart(students):
     plt.legend()
     plt.tight_layout()
     plt.show()
-    #Bar graph
+
 def student_study_hours_bar_chart(students):
 
     # Read JSON file
@@ -590,13 +590,35 @@ def student_study_hours_bar_chart(students):
     plt.tight_layout()
     plt.show()
 
+
+def pie_chart(students):
+    names = []
+    study_hours = []
+    for student in students:
+        if student.total_hours is not None and student.total_hours > 0:
+            names.append(student.name)
+            study_hours.append(student.total_hours)
+    if len(study_hours) == 0:
+        print("No study hour data available!")
+        return
+    plt.figure(figsize=(7, 7))
+    plt.pie(
+        study_hours,
+        labels=names,
+        autopct='%1.1f%%',
+        startangle=90
+    )
+    plt.title("Student-wise Study Hours Distribution")
+    plt.show()
+
 # Data Visualization submenu
 def data_visualization_menu(students):
     while True:
         print("\n--- DATA VISUALIZATION ---")
-        print("1.student study hours bar chart")
-        print("2. Student Study Hours - Line Chart")
-        print("3. Back to Main Menu")
+        print("1. Student Study Hours - Line Chart")
+        print("2. Display Student Study Hours - Bar Chart")
+        print("3.Display Student study Hours - pie chart")
+        print("4.Back to Main Menu")
 
         choice = input("\nEnter your choice: ").strip()
 
@@ -605,9 +627,13 @@ def data_visualization_menu(students):
         elif choice == "2":
             student_study_hours_bar_chart(students)
 
+        elif choice=="3":
 
-        elif choice == "3":
+            pie_chart(students)
+        elif choice=="4":
             break
+
+
 
         else:
             print("Invalid choice! Please select 1 or 2.")
