@@ -558,21 +558,57 @@ def student_study_hours_line_chart(students):
     plt.legend()
     plt.tight_layout()
     plt.show()
+    #Bar graph
+def student_study_hours_bar_chart(students):
 
+    # Read JSON file
+    df = pd.read_json("students.json")
+    # Select required columns
+    df = df[["name", "total_hours"]]
+    # Remove missing values
+    df = df.dropna(subset=["name", "total_hours"])
+    # Create bar chart
+    ax = df.plot(x="name",
+                 y="total_hours",
+                 kind="bar",
+                 color="skyblue",
+                 edgecolor="black",
+                 legend=False)
+
+    plt.title("Student Study Hours")
+    plt.xlabel("Student Names")
+    plt.ylabel("Total Study Hours")
+    # Display values above bars
+    for bar in ax.patches:
+        height = bar.get_height()
+        ax.text(bar.get_x() + bar.get_width() / 2,
+                height,
+                str(height),
+                ha="center",
+                va="bottom")
+    plt.grid(axis="y")
+    plt.tight_layout()
+    plt.show()
 
 # Data Visualization submenu
 def data_visualization_menu(students):
     while True:
         print("\n--- DATA VISUALIZATION ---")
-        print("1. Student Study Hours - Line Chart")
-        print("2. Back to Main Menu")
+        print("1.student study hours bar chart")
+        print("2. Student Study Hours - Line Chart")
+        print("3. Back to Main Menu")
 
         choice = input("\nEnter your choice: ").strip()
 
         if choice == "1":
             student_study_hours_line_chart(students)
         elif choice == "2":
+            student_study_hours_bar_chart(students)
+
+
+        elif choice == "3":
             break
+
         else:
             print("Invalid choice! Please select 1 or 2.")
 
